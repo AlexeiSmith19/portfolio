@@ -37,26 +37,20 @@ nav ul {
 }
 nav a {
     display:block;
-    background-color: #27496d;
+    background-color: #000000;
     color: white;
     text-decoration: none;
     padding:12px 25px;
     border-radius: 8px;
 }
 nav a:hover {
-    background-color: #ff0077;
+    background-color: #FF10F0;
 }
 main {
     width: 90%;
     max-width: 1100px;
     margin: 25px auto;
     flex:1;
-}
-main section {
-    background-color: white;
-    padding:20px;
-    margin-bottom:15px;
-    border-radius:13px
 }
 h2 {
     margin-top: 0;
@@ -91,25 +85,33 @@ footer {
     padding: 18px;
     margin-top: auto;
 }
-.projects {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+/* ----------------------------------------------------------------------------------------------------------------------------------- */
+.g-card {
+    background-color:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:13px;
 }
-.projects section {
-    margin: 0;
+.g-projects {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
 }
-.pageheading {
-    grid-column:1/3;
+.g-projects .g-card {
+    margin:0;
+}
+.g-pageheading {
     color:white;
 }
-@media (max-width: 700px) {
-    .projects {
+#p-webapps #s-main .g-pageheading, #p-samples #s-main .g-pageheading {
+    grid-column:1/3;
+}
+@media (max-width:700px){
+    .g-projects {
         grid-template-columns:1fr;
     }
-    .pageheading {
-        grid-column:1/2;
-    }
+    #p-webapps #s-main .g-pageheading, #p-samples #s-main .g-pageheading {
+        grid-column:1/2;}
     nav ul {
         gap:15px;
     }
